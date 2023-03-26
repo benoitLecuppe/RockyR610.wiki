@@ -14,6 +14,4 @@ Unlike on windows, you must compil the pre-realese of python for rocky linux
 > install the new python verison
 8 python3.12
 > test if python is OK
-9. sudo ln -sf /usr/bin/python3.12 /usr/bin/python  
-sudo ln -sf /usr/bin/python3.12 /usr/bin/python3
-> modify symbolink ling to run the last version by default
+9.
